@@ -1,5 +1,14 @@
 # Poe
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/poe?label=WordPress.org)](https://wordpress.org/themes/poe/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/poe)](https://wordpress.org/themes/poe/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/poe)](https://wordpress.org/support/theme/poe/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 6.2+](https://img.shields.io/badge/WordPress-6.2%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.6+](https://img.shields.io/badge/PHP-5.6%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-poe.andersnoren.se-1f1f1f)](https://poe.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=poe)
+
 Poe is a clean, flexible and fast block theme built with portfolios and blogs in mind. Its default look is a stylish white on black color scheme with yellow accents and clean sans-serif typography, but Poe is built from the ground up for flexibility. It includes ten different theme styles to choose from, and over 30 different block patterns that you can use to quickly create unique page layouts.
 
 ![Poe](https://github.com/andersnoren/poe/blob/main/screenshot.png)
@@ -7,7 +16,7 @@ Poe is a clean, flexible and fast block theme built with portfolios and blogs in
 You can download the latest stable release of Poe [from WordPress.org](https://wordpress.org/themes/poe/).
 
 ## Installing Poe
-1. Download the latest stable version of Poe through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Poe”. You can also download it from [WordPress.org](https://wordpress.org/themes/poe/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
